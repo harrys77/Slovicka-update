@@ -1,9 +1,18 @@
 {
- "code": 38,
- "name": "3.8",
- "sha256": "fe653cf97976408b106fe21d4eb2fc4ce1f23d8f8b42e50b526cc5a0d32bffbc",
+ "code": 39,
+ "name": "3.9",
+ "sha256": "bca2723b8f28cff5dc38efe239599e9a98f7715a3ef35a40694b3d5bf46d2ed9",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 39,
+   "name": "3.9",
+   "items": [
+    "🌐 Volitelný internetový slovník v Nastavení (ve výchozím stavu vypnutý)",
+    "🟩 Wordle: neznámá slova se ověří online, po hře se ukáže definice",
+    "➕ Nové slovo: tlačítko 🌐 doplní český překlad z internetu"
+   ]
+  },
   {
    "code": 38,
    "name": "3.8",
