@@ -1,0 +1,64 @@
+{
+ "code": 38,
+ "name": "3.8",
+ "sha256": "fe653cf97976408b106fe21d4eb2fc4ce1f23d8f8b42e50b526cc5a0d32bffbc",
+ "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
+ "notes": [
+  {
+   "code": 38,
+   "name": "3.8",
+   "items": [
+    "🔄 Automatické aktualizace: aplikace sama nabídne novou verzi",
+    "🆕 Okno s novinkami po každé aktualizaci"
+   ]
+  },
+  {
+   "code": 37,
+   "name": "3.7",
+   "items": [
+    "🔎 Osmisměrka: nalezené slovo se jen obtáhne, barva až na konci",
+    "🟩 Wordle: uznává i ohnuté tvary slov (-s, -ed, -ing…)",
+    "🏠 Přehled: kompaktnější, ikony se vysvětlí klepnutím na modré pole"
+   ]
+  },
+  {
+   "code": 36,
+   "name": "3.6",
+   "items": [
+    "🔗 Řetěz slov: počítač používá celý slovník",
+    "🌧️ Padající slova: anglická klávesnice a hlasová odpověď",
+    "✏️ Záložku „Z textu“ zapneš v Nastavení"
+   ]
+  },
+  {
+   "code": 35,
+   "name": "3.5",
+   "items": [
+    "😈 Nepřátelé týdne: přehlednější tečky místo srdcí"
+   ]
+  },
+  {
+   "code": 34,
+   "name": "3.4",
+   "items": [
+    "⌨️ Pole pro psaní ve hrách se posouvá nad klávesnici"
+   ]
+  },
+  {
+   "code": 33,
+   "name": "3.3",
+   "items": [
+    "😈 Oprava přeskakujícího slova u Nepřátel týdne"
+   ]
+  },
+  {
+   "code": 32,
+   "name": "3.2",
+   "items": [
+    "🔎 Osmisměrka 10×10, 8 slov, všechny směry",
+    "🎨 Nová ikona",
+    "🏳️ Jazyk jen vlajkou"
+   ]
+  }
+ ]
+}
