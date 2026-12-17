@@ -1,9 +1,16 @@
 {
- "code": 39,
- "name": "3.9",
- "sha256": "bca2723b8f28cff5dc38efe239599e9a98f7715a3ef35a40694b3d5bf46d2ed9",
+ "code": 40,
+ "name": "3.10",
+ "sha256": "96afa60016e033797b83a9677a3d90443d43a24e3cbba4a150be3e386c3b636a",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 40,
+   "name": "3.10",
+   "items": [
+    "⬆️ Pulzující ikona nahoře, když je dostupná nová verze"
+   ]
+  },
   {
    "code": 39,
    "name": "3.9",
