@@ -1,9 +1,16 @@
 {
- "code": 41,
- "name": "3.11",
- "sha256": "b88c11e491889084019e7a5336b603370215afdec8a9883bd4fdfe163dc4f05d",
+ "code": 42,
+ "name": "3.12",
+ "sha256": "27cbf3aaee5efc5006fcc54481db93fa756824c93e08aff71efd822a16750ba0",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 42,
+   "name": "3.12",
+   "items": [
+    "🔄 Aktualizace se hledají při každém spuštění (max. 1× za hodinu)"
+   ]
+  },
   {
    "code": 41,
    "name": "3.11",
