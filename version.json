@@ -1,9 +1,18 @@
 {
- "code": 40,
- "name": "3.10",
- "sha256": "96afa60016e033797b83a9677a3d90443d43a24e3cbba4a150be3e386c3b636a",
+ "code": 41,
+ "name": "3.11",
+ "sha256": "b88c11e491889084019e7a5336b603370215afdec8a9883bd4fdfe163dc4f05d",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 41,
+   "name": "3.11",
+   "items": [
+    "💡 Osmisměrka: odkrytí překladu přidá 20 s",
+    "💡 Kvíz: správná odpověď s nápovědou dává méně XP",
+    "🌧️ Padající slova: pole pro psaní nahoře, vidět i s klávesnicí"
+   ]
+  },
   {
    "code": 40,
    "name": "3.10",
