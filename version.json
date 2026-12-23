@@ -1,9 +1,17 @@
 {
- "code": 42,
- "name": "3.12",
- "sha256": "27cbf3aaee5efc5006fcc54481db93fa756824c93e08aff71efd822a16750ba0",
+ "code": 43,
+ "name": "3.13",
+ "sha256": "8b40a1b000ca44404b7f0341bb9e4f061bc01a3b7a0aa774257c2dfbc30a5fe3",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 43,
+   "name": "3.13",
+   "items": [
+    "🧱 Nová hra Slovotris: skládej kostky a po každém dopadu vyber anglický překlad",
+    "🎮 Slovotris je první v nabídce her, rychlost v Nastavení 🐢🐇🚀"
+   ]
+  },
   {
    "code": 42,
    "name": "3.12",
