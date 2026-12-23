@@ -1,9 +1,16 @@
 {
- "code": 46,
- "name": "3.16",
- "sha256": "2a115872e607020cf10a3425b61ffed2b676332f71c865da3bc4edfccb21903e",
+ "code": 47,
+ "name": "3.17",
+ "sha256": "cb0e04e59d2f38a458dfa8bca6cc14305ed5d0d2d32fd1894d498465f47cf54b",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 47,
+   "name": "3.17",
+   "items": [
+    "🔤 Šibenice: české slovo se ukáže až po uhodnutí, nápověda 💡 je bez bodu"
+   ]
+  },
   {
    "code": 46,
    "name": "3.16",
