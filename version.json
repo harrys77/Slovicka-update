@@ -1,9 +1,19 @@
 {
- "code": 44,
- "name": "3.14",
- "sha256": "819e4351d475cd50fea58bfd9f676bf6ea561f0536c19cb30ec7997200bd7310",
+ "code": 45,
+ "name": "3.15",
+ "sha256": "67b4b915ef9b92619f694a70afbffab0f6fbffe5d33955ff110a21ab7db5038f",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 45,
+   "name": "3.15",
+   "items": [
+    "⚙️ Přehlednější Nastavení: skupiny pod rozbalovacími řádky, jednotný vzhled",
+    "🔢 Nová slova denně lze nastavit od 0 do 50",
+    "🏠 Přehled: jen jeden řádek v modrém poli",
+    "🌧️ Padající slova odstraněna"
+   ]
+  },
   {
    "code": 44,
    "name": "3.14",
