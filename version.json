@@ -1,9 +1,16 @@
 {
- "code": 43,
- "name": "3.13",
- "sha256": "8b40a1b000ca44404b7f0341bb9e4f061bc01a3b7a0aa774257c2dfbc30a5fe3",
+ "code": 44,
+ "name": "3.14",
+ "sha256": "819e4351d475cd50fea58bfd9f676bf6ea561f0536c19cb30ec7997200bd7310",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 44,
+   "name": "3.14",
+   "items": [
+    "🎮 Hry jsou v nabídce Kvízy úplně nahoře, kvízy a poslech pod nimi"
+   ]
+  },
   {
    "code": 43,
    "name": "3.13",
