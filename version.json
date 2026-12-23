@@ -1,9 +1,16 @@
 {
- "code": 45,
- "name": "3.15",
- "sha256": "67b4b915ef9b92619f694a70afbffab0f6fbffe5d33955ff110a21ab7db5038f",
+ "code": 46,
+ "name": "3.16",
+ "sha256": "2a115872e607020cf10a3425b61ffed2b676332f71c865da3bc4edfccb21903e",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 46,
+   "name": "3.16",
+   "items": [
+    "🃏 Nová hra Pexeso: najdi dvojice slovo a překlad"
+   ]
+  },
   {
    "code": 45,
    "name": "3.15",
