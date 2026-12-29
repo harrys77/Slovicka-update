@@ -1,9 +1,18 @@
 {
- "code": 49,
- "name": "3.19",
- "sha256": "b1896fc90775cd1a4d9444b0b53cf9d08d3ff1d103ba01d1fcab1cfbdee76ee2",
+ "code": 50,
+ "name": "3.20",
+ "sha256": "ef2e4a27af30db9a46ae6d311223c8673313f245b9834b4d365015187d44ab34",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 50,
+   "name": "3.20",
+   "items": [
+    "🗂️ Nová sekce Témata ve Slovíčkách: 22 sad slov (jídlo, zvířata, tělo, doprava…) a 4 sady frází, EN i ES",
+    "🃏 Procházení kartiček, 🎯 mini kvíz a ➕ zařazení sady do denního plánu",
+    "⚠️ Texty sad psala AI, mohou obsahovat drobné chyby"
+   ]
+  },
   {
    "code": 49,
    "name": "3.19",
