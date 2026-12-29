@@ -1,9 +1,18 @@
 {
- "code": 47,
- "name": "3.17",
- "sha256": "cb0e04e59d2f38a458dfa8bca6cc14305ed5d0d2d32fd1894d498465f47cf54b",
+ "code": 48,
+ "name": "3.18",
+ "sha256": "a47a219056d5dc1c71a0000c969b2ac71840c9d11f81e7179d6c1f72f47a4b8b",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 48,
+   "name": "3.18",
+   "items": [
+    "🧱 Slovotris: nová kostka se neukáže před odpovědí",
+    "🎨 Nová ikona s vlajkami",
+    "🌍 Kvízy: odkazy na oficiální poslech (BBC, VOA, British Council) a seriály"
+   ]
+  },
   {
    "code": 47,
    "name": "3.17",
