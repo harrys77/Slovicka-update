@@ -1,9 +1,16 @@
 {
- "code": 48,
- "name": "3.18",
- "sha256": "a47a219056d5dc1c71a0000c969b2ac71840c9d11f81e7179d6c1f72f47a4b8b",
+ "code": 49,
+ "name": "3.19",
+ "sha256": "b1896fc90775cd1a4d9444b0b53cf9d08d3ff1d103ba01d1fcab1cfbdee76ee2",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 49,
+   "name": "3.19",
+   "items": [
+    "🎨 Ikona: české, britské a španělské vlajky v popředí"
+   ]
+  },
   {
    "code": 48,
    "name": "3.18",
