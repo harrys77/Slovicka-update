@@ -1,9 +1,16 @@
 {
- "code": 52,
- "name": "1.1",
- "sha256": "c279b6403c4795e173439881614254286dfb2fa3c9e8ae16917753eea9dd6275",
+ "code": 53,
+ "name": "1.2",
+ "sha256": "cea87cad302d49ffef3d374e17462b6148e3fd6f4a53f13fc2315e728ea71280",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 53,
+   "name": "1.2",
+   "items": [
+    "🛠️ Pole „Nový uživatel“ už není zbytečně vysoké"
+   ]
+  },
   {
    "code": 52,
    "name": "1.1",
