@@ -1,9 +1,18 @@
 {
- "code": 50,
- "name": "3.20",
- "sha256": "ef2e4a27af30db9a46ae6d311223c8673313f245b9834b4d365015187d44ab34",
+ "code": 51,
+ "name": "1.0",
+ "sha256": "9f3386a750ef4b6e672e4be8c3d5edab3446ef5f2a9ed234fdd220818f37efe4",
  "apk": "https://raw.githubusercontent.com/harrys77/Slovicka-update/main/Slovicka.apk",
  "notes": [
+  {
+   "code": 51,
+   "name": "1.0",
+   "items": [
+    "🧩 Mluvnice: kombinované cvičení „Celá úroveň“ (20 úloh ze všech lekcí úrovně, s přehledem chyb)",
+    "🔄 Kontrola aktualizací vždy stáhne čerstvý soubor",
+    "🔢 Číslování verzí začíná znovu od 1.0"
+   ]
+  },
   {
    "code": 50,
    "name": "3.20",
